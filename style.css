@@ -15,7 +15,7 @@ h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.05;letter-spacing:-.045em;marg
 p{color:#c3d5ed;margin:12px 0}
 .hero p{font-size:clamp(18px,2vw,22px)}
 fieldset{border:0;margin:28px 0 0;padding:0;display:flex;gap:8px;flex-wrap:wrap}
-legend,input{position:absolute;opacity:0;width:1px}
+legend,input{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);pointer-events:none}
 span{padding:11px 16px;display:block;border-radius:16px;background:#24395e;cursor:pointer;font-weight:650}
 input:checked+span{background:#ffbf43;color:#101a2e}
 input:focus-visible+span{outline:3px solid white;outline-offset:3px}
@@ -42,4 +42,15 @@ footer nav{gap:20px}
  .pair{gap:0}
  span{padding:10px 12px;font-size:15px}
  header{padding:18px 0}
+}
+.story{display:grid;grid-template-columns:2fr 3fr;gap:6%;padding:clamp(18px,4vw,44px)}
+.story h2{line-height:1.25}
+.story blockquote{margin:24px 0 0;font-size:clamp(20px,2vw,26px);line-height:1.35;font-weight:650}
+.story blockquote p{color:white}
+.story blockquote p:nth-child(2){color:#ffbf43}
+.story p:first-child{margin-top:0}
+.story p:last-child{margin-bottom:0}
+.story .close{color:#76e1cf;font-weight:650}
+@media(max-width:780px){
+ .story{grid-template-columns:1fr;gap:24px}
 }
