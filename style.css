@@ -1,0 +1,45 @@
+*{box-sizing:border-box}
+body{margin:auto;width:min(1100px,90%);background:radial-gradient(ellipse at 77% 20%,#203d68,transparent 55%),#091428;color:#f8fbff;font:17px/1.55 system-ui,sans-serif;min-height:100vh}
+header,footer,nav,.logo{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{padding:26px 0}
+.logo{font-size:22px;letter-spacing:-.9px;color:white;font-weight:800}
+img{border-radius:14px}
+a{color:#ffcd67;text-decoration:none}
+a:hover{text-decoration:underline}
+header nav{gap:2px}
+header nav a{padding:10px;color:#bdd0ee;font-size:14px}
+[aria-current]{color:white;background:#314b75;border-radius:12px}
+h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.05;letter-spacing:-.045em;margin:28px 0;overflow-wrap:anywhere}
+.hero,.pair{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6%;margin:42px 0}
+.hero h1{font-size:clamp(3rem,6.5vw,5.6rem);margin:0 0 24px}
+p{color:#c3d5ed;margin:12px 0}
+.hero p{font-size:clamp(18px,2vw,22px)}
+fieldset{border:0;margin:28px 0 0;padding:0;display:flex;gap:8px;flex-wrap:wrap}
+legend,input{position:absolute;opacity:0;width:1px}
+span{padding:11px 16px;display:block;border-radius:16px;background:#24395e;cursor:pointer;font-weight:650}
+input:checked+span{background:#ffbf43;color:#101a2e}
+input:focus-visible+span{outline:3px solid white;outline-offset:3px}
+.card{border-radius:36px;background:linear-gradient(165deg,#295695,#365982 49%,#10213e 90%);text-align:center;overflow:hidden;box-shadow:inset 0 1px #ffffff40,0 20px 60px #030a1833}
+.tip{padding:36px;min-height:420px;display:none}
+.t0{display:block}
+body:has([value="1"]:checked) .t1,body:has([value="2"]:checked) .t2{display:block}
+body:has([value="1"]:checked) .t0,body:has([value="2"]:checked) .t0{display:none}
+.t1{background:linear-gradient(#264669,#152d46)}
+.t2{background:linear-gradient(#5b5385,#15223a)}
+.art{font:140px/1.3 system-ui;color:#ffce66;filter:drop-shadow(0 0 24px #ffbc4344)}
+strong{font-size:32px}
+.tip p{color:white}
+.pair{align-items:stretch;gap:18px}
+section{padding:25px 28px;background:#172844;border:1px solid #ffffff10;border-radius:22px;margin-bottom:16px}
+h2{font-size:22px;color:#76e1cf;margin:0}
+main:not(.index){max-width:780px;margin:0 auto 42px}
+footer{font-size:15px;border-top:1px solid #ffffff25;overflow-wrap:anywhere}
+footer nav{gap:20px}
+@media(max-width:780px){
+ .hero,.pair{grid-template-columns:1fr;gap:22px;margin:22px 0}
+ .tip{min-height:310px;padding:18px}
+ .art{font-size:94px}
+ .pair{gap:0}
+ span{padding:10px 12px;font-size:15px}
+ header{padding:18px 0}
+}
