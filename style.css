@@ -54,3 +54,14 @@ footer nav{gap:20px}
 @media(max-width:780px){
  .story{grid-template-columns:1fr;gap:24px}
 }
+.method-tab{font-weight:650;padding:10px 14px;border:1px solid #ffcd6759;border-radius:14px}
+.method .lead{font-size:1.22rem;margin-bottom:28px}
+.method strong{font-size:1.16rem;line-height:1.4;color:#7fe0d3}
+.method ul{padding:0;list-style:none}
+.method li+li{border-top:1px solid #365074}
+.method li a{display:block;padding:13px 0;overflow-wrap:anywhere}
+.method h2,.privacy h2{overflow-wrap:anywhere}
+@media(max-width:780px){
+ .method-tab{order:3;text-align:center;width:100%}
+ .method section{padding:20px}
+}
